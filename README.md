@@ -2,14 +2,6 @@ CELEBRA-Q SERVER OS 🧠⚛️
 
 Enterprise-Grade Quantum-Neuromorphic Operating System
 
-https://img.shields.io/badge/License-Apache%202.0-blue.svg
-https://img.shields.io/badge/Release-v1.0--alpha-important
-https://img.shields.io/badge/build-simulation-orange
-https://img.shields.io/badge/docs-whitepaper-brightgreen
-https://img.shields.io/badge/docker-available-important
-https://img.shields.io/badge/K8s-Compatible-blue
-https://img.shields.io/badge/Multi--Cloud-AWS%2CAzure%2CGCP-9cf
-https://img.shields.io/badge/Security-Quantum%20Safe-red
 
 🚀 Revolutionizing Enterprise Computing
 
